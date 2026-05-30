@@ -7,128 +7,127 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>making an order</title>
     <!-- style -->
-    <link rel="stylesheet" href="style/style.css">
     <link rel="stylesheet" href="style/normalaize.css">
-
+    <link rel="stylesheet" href="style/style.css">
 </head>
 
 <body>
     <!-- board -->
-    <div class="main">
-        <div class="product-cards">
-            <div class="product-cards__items">
-                <div class="product-cards__content">
-                    <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
-                </div>
-                <div class="product-cards__content_bg_White">
+    <main class="main">
+        <section class="product-cards">
+            <!-- Normal Card 1 -->
+            <article class="product-cards__item">
+                <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+                <div class="product-cards__details">
                     <h3 class="product-cards__title">Chai with legs 1</h3>
-                    <span class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi ea dolore doloremque laborum et ut adipisci quis, iusto sint</span>
-                    <ul class="product-cards__parametrs">
+                    <p class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi ea dolore doloremque laborum et ut adipisci quis, iusto sint</p>
+                    <ul class="product-cards__parameters">
                         <li>size: 55 x 57 x 80</li>
-                        <li>color: <div class="product-cards__color-indicator_green" alt="green">
-                                <div />
-                        </li>
+                        <li>color: <div class="product-cards__color-indicator product-cards__color-indicator--green" title="green"></div></li>
                     </ul>
                     <span class="product-cards__price">price: 240 <small>$</small></span>
-                    <a class="product-cards__order" href="#" onclick="order(1)">order</a>
+                    <button class="product-cards__order" onclick="order(this)">order</button>
                 </div>
-            </div>
-            <div class="product-cards__items">
-                <div class="product-cards__content">
-                    <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
-                </div>
-                <div class="product-cards__content_bg_White">
+            </article>
+
+            <!-- Normal Card 2 -->
+            <article class="product-cards__item">
+                <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+                <div class="product-cards__details">
                     <h3 class="product-cards__title">Chai with legs 2</h3>
-                    <span class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit.Excepturi
-                        ea dolore doloremque laborum et ut adipisci quis, iusto sint</span>
-                    <ul class="product-cards__parametrs">
+                    <p class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi ea dolore doloremque laborum et ut adipisci quis, iusto sint</p>
+                    <ul class="product-cards__parameters">
                         <li>size: 55 x 57 x 80</li>
-                        <li>color: <div class="product-cards__color-indicator_green" alt="green">
-                                <div />
-                        </li>
+                        <li>color: <div class="product-cards__color-indicator product-cards__color-indicator--blue" title="blue"></div></li>
                     </ul>
                     <span class="product-cards__price">price: 180 <small>$</small></span>
-                    <a class="product-cards__order" href="#" onclick="order(2)">order</a>
+                    <button class="product-cards__order" onclick="order(this)">order</button>
                 </div>
-            </div>
-            <div class="product-cards__items">
-                <div class="product-cards__content">
-                    <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
-                </div>
-                <div class="product-cards__content_bg_White">
+            </article>
+
+            <!-- Normal Card 3 -->
+            <article class="product-cards__item">
+                <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+                <div class="product-cards__details">
                     <h3 class="product-cards__title">Chai with legs 3</h3>
-                    <span class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit.Excepturi
-                        ea dolore doloremque laborum et ut adipisci quis, iusto sint</span>
-                    <ul class="product-cards__parametrs">
+                    <p class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi ea dolore doloremque laborum et ut adipisci quis, iusto sint</p>
+                    <ul class="product-cards__parameters">
                         <li>size: 55 x 57 x 80</li>
-                        <li>color: <div class="product-cards__color-indicator_green" alt="green">
-                                <div />
-                        </li>
+                        <li>color: <div class="product-cards__color-indicator product-cards__color-indicator--red" title="red"></div></li>
                     </ul>
                     <span class="product-cards__price">price: 470 <small>$</small></span>
-                    <a class="product-cards__order" href="#" onclick="order(3)">order</a>
+                    <button class="product-cards__order" onclick="order(this)">order</button>
                 </div>
-            </div>
-            <div class="product-cards__items">
-                <div class="product-cards__content">
-                    <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+            </article>
+
+            <!-- Wide Card 4 -->
+            <article class="product-cards__item product-cards__item--wide">
+                <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+                <div class="product-cards__details">
+                    <h3 class="product-cards__title">Chai with legs 4 (Premium)</h3>
+                    <p class="product-cards__info">Premium quality chair with advanced ergonomics and luxury materials. Perfect for long working hours.</p>
+                    <ul class="product-cards__parameters">
+                        <li>size: 60 x 60 x 90</li>
+                        <li>color: <div class="product-cards__color-indicator product-cards__color-indicator--black" title="black"></div></li>
+                    </ul>
+                    <span class="product-cards__price">price: 850 <small>$</small></span>
+                    <button class="product-cards__order" onclick="order(this)">order</button>
                 </div>
-                <div class="product-cards__content_bg_White">
-                    <h3 class="product-cards__title">Chai with legs 4</h3>
-                    <span class="product-cards__info">Lorem ipsum dolor, sit amet consectetur adipisicing elit.Excepturi
-                        ea dolore doloremque laborum et ut adipisci quis, iusto sint</span>
-                    <ul class="product-cards__parametrs">
-                        <li>size: 55 x 57 x 80</li>
-                        <li>color: <div class="product-cards__color-indicator_green" alt="green"></div>
-                        </li>
+            </article>
+
+            <!-- Wide Card 5 -->
+            <article class="product-cards__item product-cards__item--wide">
+                <img class="product-cards__img" src="img/pic-armchair.png" alt="photo-chair">
+                <div class="product-cards__details">
+                    <h3 class="product-cards__title">Chai with legs 5 (Compact)</h3>
+                    <p class="product-cards__info">Compact and stylish chair suitable for small spaces without sacrificing comfort.</p>
+                    <ul class="product-cards__parameters">
+                        <li>size: 45 x 45 x 75</li>
+                        <li>color: <div class="product-cards__color-indicator product-cards__color-indicator--yellow" title="yellow"></div></li>
                     </ul>
                     <span class="product-cards__price">price: 154 <small>$</small></span>
-                    <a class="product-cards__order" href="#" onclick="order(4)">order</a>
+                    <button class="product-cards__order" onclick="order(this)">order</button>
                 </div>
-            </div>
-        </div>
-
-    </div>
+            </article>
+        </section>
+    </main>
 
     <!-- popup -->
     <div class="popup" id="popup">
         <div class="popup__window">
-            <h1 class="popup__title">Order form</h1>
+            <h2 class="popup__title">Order form</h2>
             <!-- card -->
-            <div class="popup__items">
-                <div class="popup__content">
-                    <img class="popup__img" src="img/pic-armchair.png" alt="photo">
-                </div>
-                <div class="popup__content_bg_white">
-                    <h3 class="popup__card-title">Наименование</h3>
-                    <span class="popup__card-info">Lorem ipsum dolor, sit amet consectetur adipisicing elit.Excepturi ea
-                        dolore doloremque laborum et ut adipisci quis iusto sint</span>
-                    <div class="popup_card-param-price">
-                        <ul class="popup__card-parametrs">
-                            <li>size: 55x55x55</li>
-                            <li>color:</li>
+            <article class="popup__item">
+                <img class="popup__img" id="popup-img" src="" alt="photo">
+                <div class="popup__details">
+                    <h3 class="popup__card-title" id="popup-title">Наименование</h3>
+                    <p class="popup__card-info" id="popup-info"></p>
+                    <div class="popup__card-bottom">
+                        <ul class="popup__card-parameters" id="popup-parameters">
+                            <!-- Populated by JS -->
                         </ul>
-                        <span class="popup__card-price">price: 240<small>$</small></span>
+                        <span class="popup__card-price" id="popup-price"></span>
                     </div>
                 </div>
-            </div>
+            </article>
             <!-- input -->
-            <div class="popup__input-data">
-                <!-- popup__input-data-iner -->
-                <div>
-                    <span>Your name</span>
-                    <input type="text" name="user_name" id="user_name" placeholder="Enter Name" required autofocus>
+            <form class="popup__form" id="order-form">
+                <div class="popup__input-group">
+                    <div class="popup__input-field">
+                        <label for="user_name">Your name</label>
+                        <input type="text" name="user_name" id="user_name" placeholder="Enter Name" required autofocus>
+                    </div>
+                    <div class="popup__input-field">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" name="phone" id="phone" placeholder="+7 (___)___ __-__" required>
+                    </div>
                 </div>
-                <div>
-                    <span>Phone number</span>
-                    <input type="tel" name="phone" id="phone" placeholder="+7 (___)___ __-__">
+                <!-- button -->
+                <div class="popup__actions">
+                    <button id="popup__button-cancel" type="button">cancel</button>
+                    <button id="popup__button-send" type="submit">send</button>
                 </div>
-            </div>
-            <!-- button -->
-            <div class="popup__button">
-                <button href="#" id="popup__button-cancel" type="reset">cancel</button>
-                <button href="#" id="popup__button-send" type="submit">send</button>
-            </div>
+            </form>
         </div>
     </div>
 
